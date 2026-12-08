@@ -110,7 +110,9 @@
       "launchAtStartup": "Starta automatiskt efter inloggning",
       "launchMinimized": "Automatisk start: starta dolt",
       "showInContextMenu": "Visa LocalSend i snabbmenyn",
-      "animations": "Animationer"
+      "animations": "Animationer",
+      "alwaysOnTop": "Alltid överst",
+      "alwaysOnTopUnavailable": "Stöds inte i Wayland"
     },
     "receive": {
       "title": "Ta emot",
@@ -450,7 +452,8 @@
       "name": "Enhetens namn",
       "auto": "(automatiskt)",
       "ip": "IP-adress",
-      "port": "Port"
+      "port": "Port",
+      "invalidPort": "Ange ett heltal mellan 1 och 65 535."
     },
     "fileInfo": {
       "title": "Filinformation",
